@@ -394,6 +394,7 @@
 }
 @media (max-width: 480px) {
  .gallery-archive .archive-grid { grid-template-columns: 1fr; }
+ .gallery-archive #manatee-elementary .archive-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 650px) {
  .some-math-page .math-tab-panel .topic-visual-grid { gap: 36px; }
