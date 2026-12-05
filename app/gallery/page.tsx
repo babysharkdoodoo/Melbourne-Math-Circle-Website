@@ -19,7 +19,6 @@ const manateePhotos = [
  { file: 4, alt: "A student writes on a worksheet while classmates work at nearby tables" },
  { file: 54, alt: "Three students work through a problem together at a table" },
  { file: 65, alt: "A volunteer and student reach across a game board to pass a piece" },
- { file: 5, alt: "A student holds a pencil and looks toward the front of the classroom" },
  { file: 68, alt: "Students bring their papers to a Math Circle volunteer at the activity table" },
  { file: 7, alt: "An adult bends over the activity table as a student examines a paper strip" },
  { file: 72, alt: "Students and volunteers work around several tables during the classroom activity" },
