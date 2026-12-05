@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { ArrowUpRight, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 const circleLinks = [{ name: "Our story", href: "/about" }, { name: "Team", href: "/team" }, { name: "Event gallery", href: "/gallery" }, { name: "Volunteer", href: "/volunteers" }, { name: "For schools", href: "/for-schools" }, { name: "Some Math", href: "/some-math" }];
 
@@ -40,11 +40,11 @@ export default function Header() {
       <nav className="desktop-navigation" aria-label="Main navigation">
         {circleLinks.map(link => <Link key={link.href} href={link.href} aria-current={pathname === link.href ? "page" : undefined}>{link.name}</Link>)}
       </nav>
-      <Link href="/join-us" className="header-join">Join the circle <ArrowUpRight size={19} /></Link>
+      <Link href="/join-us" className="header-join">Join the circle</Link>
       <button className="mobile-menu-toggle" ref={menuButton} aria-label="Open menu" aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(true)}><Menu size={26} /></button>
       {open && <div ref={dialog} className="mobile-navigation" id="mobile-navigation" role="dialog" aria-modal="true" aria-label="Navigation">
         <div className="mobile-menu-top"><span>Menu</span><button ref={closeButton} aria-label="Close menu" onClick={closeMenu}><X size={30} /></button></div>
-        <nav aria-label="Mobile navigation">{[...circleLinks, { name: "Contact us", href: "/contact" }].map(link => <Link href={link.href} key={link.href} onClick={() => setOpen(false)}>{link.name}<ArrowUpRight size={26} /></Link>)}<Link className="mobile-join" href="/join-us">Join the circle <ArrowUpRight size={26} /></Link></nav>
+        <nav aria-label="Mobile navigation">{[...circleLinks, { name: "Contact us", href: "/contact" }].map(link => <Link href={link.href} key={link.href} onClick={() => setOpen(false)}>{link.name}</Link>)}<Link className="mobile-join" href="/join-us">Join the circle</Link></nav>
       </div>}
     </header>
   );

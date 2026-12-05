@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import { PageShell } from "@/components/page-shell";
 export const metadata: Metadata = {title:"Our story | Melbourne Math Circle",description:"How Melbourne Math Circle began in 2023, its volunteer-led sessions, and community outreach."};
@@ -16,6 +15,6 @@ export default function AboutPage() {
    <p data-motion>IndiaFest brought those activities to a community setting. The visit to University Park Elementary gave volunteers experience explaining puzzles to a school group. You can find photos from both visits in the event gallery.</p>
    <h3 data-motion>How a session worked</h3><p data-motion>After an introduction, students tried a problem and wrote down their reasoning. Volunteers answered questions and compared solutions with the group, including approaches that reached the same answer in different ways.</p><p data-motion>Sessions were free and open to all experience levels, including students who had never joined a math team. Students could work at their own pace, with volunteers available to help at the table.</p>
   </div></section>
-  <section className="nav-section about-chapter about-chapter-light"><h2>The people behind it</h2><div><p data-motion>Eshan serves as Founder and President. Faizan Ahmed, the President-Elect, helps the chapter reach local schools. Aanya Patel leads curriculum planning, and Kavish Patel serves as Secretary. Student volunteers support the chapter’s teaching and outreach work.</p><div className="about-current"><h3 data-motion>The chapter today</h3><p data-motion>Our monthly library sessions have finished. The photos and math materials are still here to explore, and you’re welcome to work through the activities at home or in class.</p><p data-motion>If you’d like us to visit your school, email Faizan.</p><Link href="/for-schools" className="text-link" data-motion>Ask about a school visit <ArrowRight size={20}/></Link></div></div></section>
+  <section className="nav-section about-chapter about-chapter-light"><h2>The people behind it</h2><div><p data-motion>Eshan serves as Founder and President. Faizan Ahmed, the President-Elect, helps the chapter reach local schools. Aanya Patel leads curriculum planning, and Kavish Patel serves as Secretary. Student volunteers support the chapter’s teaching and outreach work.</p><div className="about-current"><h3 data-motion>The chapter today</h3><p data-motion>Our monthly library sessions have finished. The photos and math materials are still here to explore, and you’re welcome to work through the activities at home or in class.</p><p data-motion>If you’d like us to visit your school, email Faizan.</p><Link href="/for-schools" className="text-link" data-motion>Ask about a school visit</Link></div></div></section>
  </PageShell>;
 }

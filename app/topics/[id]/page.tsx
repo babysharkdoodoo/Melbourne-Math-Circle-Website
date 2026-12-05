@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { getTopicById, getRelatedTopics, generateTopicStaticParams } from "@/lib/topics";
 import { PageShell } from "@/components/page-shell";
 
@@ -24,8 +24,8 @@ export default async function TopicDetailPage({params}:Props) {
   <article className="nav-section reading-article"><figure className="reading-illustration"><Image src={topic.image} alt={topic.title+" diagram"} width={640} height={400} sizes="(max-width:650px) 100vw, 480px" priority/></figure>
    {topic.sections.map(section=><section className="reading-section" key={section.heading}><h2>{section.heading}</h2><p data-motion>{section.body}</p>{references[id]?.heading===section.heading&&<a className="reading-source" href={references[id].url} target="_blank" rel="noopener noreferrer">{references[id].name}</a>}</section>)}
    <section className="reading-section reading-problems"><h2>Practice problems</h2><ol>{topic.problems.map(problem=><li key={problem.question}><p>{problem.question}</p><details><summary>Show hint</summary><p>{problem.hint}</p></details></li>)}</ol></section>
-   <Link href="/fun-math-problems" className="text-link">More practice problems <ArrowUpRight size={18}/></Link>
+   <Link href="/fun-math-problems" className="text-link">More practice problems</Link>
   </article>
-  <section className="nav-section reading-related"><h2>Related guides</h2><nav aria-label="Related topic guides">{related.map(item=><Link href={"/topics/"+item.id} key={item.id}>{item.title}<ArrowUpRight size={20}/></Link>)}</nav></section>
+  <section className="nav-section reading-related"><h2>Related guides</h2><nav aria-label="Related topic guides">{related.map(item=><Link href={"/topics/"+item.id} key={item.id}>{item.title}</Link>)}</nav></section>
  </PageShell>;
 }

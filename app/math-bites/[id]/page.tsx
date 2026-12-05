@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { getAllPostIds, getPostData, getSortedPostsData } from "@/lib/blog";
 import MathContent from "@/components/math-content";
 import InteractiveGeometryExplorer from "@/components/interactive-geometry-explorer";
@@ -19,6 +19,6 @@ export default async function MathBitePage({params}:Props){
   <article className="nav-section reading-article"><figure className="reading-illustration article-illustration"><Image src={post.image} alt="" width={640} height={400} sizes="(max-width:650px) 100vw, 400px"/></figure><div className="reading-copy"><MathContent content={post.content}/></div>
    {post.tags.includes("geometry")&&<details className="reading-tool"><summary>Geometry calculator</summary><InteractiveGeometryExplorer/></details>}
   </article>
-  {related.length>0&&<section className="nav-section reading-related"><h2>Related articles</h2><nav aria-label="Related Math Bites">{related.map(item=><Link href={"/math-bites/"+item.id} key={item.id}>{item.title}<ArrowUpRight size={20}/></Link>)}</nav></section>}
+  {related.length>0&&<section className="nav-section reading-related"><h2>Related articles</h2><nav aria-label="Related Math Bites">{related.map(item=><Link href={"/math-bites/"+item.id} key={item.id}>{item.title}</Link>)}</nav></section>}
  </PageShell>;
 }

@@ -101,7 +101,7 @@
 .reading-related { border-top: 1px solid #12334f30; }
 .reading-related h2 { font-size: 32px; }
 .reading-related nav { display: flex; flex-wrap: wrap; gap: 20px 40px; }
-.reading-related nav a { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-size: 20px; }
+.reading-related nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 20px; text-decoration: underline; }
 .mmc-site main .page-shell .chip { text-transform: none; letter-spacing: 0; border-radius: 0; font-size: 16px; }
 .practice-context { font-size: 15px; line-height: 1.5; color: #526b80; margin-bottom: 20px; }
 @media (max-width: 750px) {
@@ -176,9 +176,7 @@
 .resource-sections > section:last-child { margin-bottom: 0; }
 .resource-entry { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; padding-block: 24px; border-top: 1px solid #12334f35; }
 .resource-entry h3 { font-size: 21px; margin-bottom: 8px; }
-.resource-entry h3 a, .book-shelf h3 a { text-decoration: none; }
-.resource-entry h3 a:hover, .book-shelf h3 a:hover { text-decoration: underline; }
-.resource-entry svg, .book-shelf svg { display: inline-block; vertical-align: middle; }
+.resource-entry h3 a, .book-shelf h3 a { text-decoration: underline; }
 .nav-page .resource-entry p { font-size: 16px; margin: 0; }
 .book-shelf { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; }
 .book-shelf article { border-top: 3px solid var(--mmc-ink); padding-top: 20px; }
@@ -239,9 +237,7 @@
 .handout-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
 .handout-entry { padding: 24px; background: white; display: flex; flex-direction: column; align-items: start; }
 .handout-entry h3 { margin-top: 12px; font-size: 23px; }
-.handout-entry h3 a, .channel-directory h3 a, .tool-preview-grid h3 a { text-decoration: none; }
-.handout-entry h3 a:hover, .channel-directory h3 a:hover, .tool-preview-grid h3 a:hover { text-decoration: underline; }
-.handout-entry svg, .channel-directory svg, .tool-preview-grid svg { display: inline-block; vertical-align: middle; }
+.handout-entry h3 a, .channel-directory h3 a, .tool-preview-grid h3 a { text-decoration: underline; }
 .nav-page .handout-entry p, .nav-page .channel-directory p, .nav-page .tool-preview-grid p { font-size: 16px; }
 .handout-entry .text-link { margin-top: auto; }
 .channel-directory { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }

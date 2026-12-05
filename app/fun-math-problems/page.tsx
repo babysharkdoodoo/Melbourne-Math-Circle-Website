@@ -3,7 +3,6 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
-  ArrowRight,
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
@@ -583,10 +582,10 @@ export default function FunMathProblemsPage() {
 
             <div style={{ maxWidth: 820, margin: "18px auto 0", display: "flex", justifyContent: "space-between", gap: 12, flexWrap: "wrap" }}>
               <Link href="/some-math#topics" className="btn btn-secondary">
-                Topic guides <ArrowRight size={14} />
+                Topic guides
               </Link>
               <Link href="/contact" className="btn btn-primary">
-                Submit a problem <ArrowRight size={14} />
+                Submit a problem
               </Link>
             </div>
           </div>
